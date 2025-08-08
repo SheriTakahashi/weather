@@ -1,0 +1,23 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.today {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: 300px;
+}
+
+.week {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+  gap: 60px;
+}
